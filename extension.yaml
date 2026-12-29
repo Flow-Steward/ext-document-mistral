@@ -2,7 +2,7 @@ manifest_version: 2
 lifecycle: {data_schema_version: 1, data_migrations: []}
 extension_id: flowsteward.mistral-document
 kind: tool_provider
-version: 0.1.7
+version: 0.1.8
 display_name: Mistral Document AI
 description: |-
   Turn PDF artifacts into text and structured data for document review and processing workflows with Mistral Document AI. The action uses Mistral's OCR service. Supply a JSON Schema when you want document data organized into named fields, or use the text output directly in later workflow steps. A complete JSON result is also saved as an artifact.
@@ -73,10 +73,10 @@ python_requirements:
   hashes:
   - sha256:381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231
 - name: rpds-py
-  version: 2026.9.1
+  version: 2026.12.2
   hashes:
-  - sha256:2693b2728bbcc48d09a981a356954b0c47c53ff25b545856f28a889ea619f69a
-  - sha256:addeda51556dac7c1a2f14cda62db8b621cd12afba3091d03a96c72932387eab
+  - sha256:6dd2f03b32ceaa1845a67a3e86fb223d4a4b31477c47fd5685a24cb5426e23ce
+  - sha256:766949b55603920e450a9f38025af80cedd35d0af0237162067d929efa82aa9f
 - name: typing-extensions
   version: 4.16.0
   hashes:
